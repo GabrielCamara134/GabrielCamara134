@@ -1,16 +1,34 @@
-## Hi there 👋
+  # Gabriel Camara
 
-<!--
-**GabrielCamara134/GabrielCamara134** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante do Tecnico em Infomática Correspondente ao ensino Médio
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>★ My name is Gabriel Camara;</p>
+<p>★ I am Studying at EAJ;</p>
+<p>★ I live in Ceara-Mirim/RN - Brazil;</p>
+
+## Skills 👨‍💻
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,python,java,arduino,c,cpp,html,js,postgres" />
+  </a>
+</p>
+
+
+## Tools 🧰
+
+- Linux/Unix
+- Git
+- Github
+- Python
+- Java
+- C++
+- Arduino
+
+##
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=tiagotobias2003&label=Profile%20views&color=fe428e&style=background:#3630a3;color:white;">
+</div>
